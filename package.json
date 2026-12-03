@@ -1,0 +1,20 @@
+{
+  "name": "x402-web-data-agent",
+  "version": "1.0.0",
+  "description": "Pay SpecStream per call in USDC with x402 on Base: no sign up, no API key.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://specstream.ai/x402",
+  "scripts": {
+    "pay": "tsx x402_client.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
